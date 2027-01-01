@@ -280,6 +280,7 @@ export LDFLAGS="%{rpmldflags}"
 	%{?with_samurai:-DNinja_EXECUTABLE:FILEPATH=/usr/bin/samu} \
 	-DQT_BUILD_EXAMPLES=OFF \
 	-DQT_DISABLE_RPATH=TRUE \
+	-DQT_NO_FEATURE_AUTO_RESET=ON \
 	-DQT_GENERATE_SBOM:BOOL=OFF
 
 %{__cmake} --build build --verbose %{_smp_mflags}
