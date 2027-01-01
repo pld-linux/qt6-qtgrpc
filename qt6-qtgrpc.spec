@@ -4,12 +4,6 @@
 # Thus, for plugins separated into subpackages, we package plugins .cmake file
 # together with module, and the rest of .cmake files in appropriate -devel subpackage.
 #
-# TODO:
-# - lipi bcond/BRs?
-# - -doc/-doc-qch mess: make packages per library (then split qt6-doc and qt6-doc-qch) or per submodule (like in qt5)?
-# - move files out of Qt6Qml/Qt6Qml-devel to packages they belong to
-# - build qtopenapi component (BR: maven)
-#
 # Conditional build:
 # -- build targets
 %bcond_without	doc				# Documentation
